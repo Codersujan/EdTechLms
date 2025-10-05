@@ -1,1 +1,1 @@
-## This is Lms Project
+## This is Lms Project and we can use it as a online learning platform. Where teachers can arrange or scheduled live classes, give online notes to their specific topics to the students and teachers or mentors can see or visualize the performamce of every students enrolled on our platform, so that they can give specific advice to a specific student for better learning.
